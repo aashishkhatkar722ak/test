@@ -1,0 +1,3 @@
+khatkar dairy farm
+ git config --global user.email "aashishkhatkar722.ak@gmail.com"
+ git config --global user.name "aashishkhatkar722ak"
